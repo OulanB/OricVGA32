@@ -4,7 +4,7 @@
 
 #include "types.h"
 
-#include "System_d.h"
+#include "system_d.h"
 
 void fileCopySdFatToSpiFat(char *sdInDir, char *spiOutDir) {
     char nameIn[256];
